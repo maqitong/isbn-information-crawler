@@ -1,0 +1,10 @@
+image/
+*.log
+*.txt
+__pycache__/
+*.pyc
+.pytest_cache/
+isbn_crawler_env/
+*.xlsx
+*.docx
+*.doc
